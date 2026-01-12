@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TransTime — Калькуляторы</title>
+  <link rel="icon" href="/assets/logo-tt.png" />
+  <link rel="stylesheet" href="/calc/tt-calc.css" />
+  <style>
+    .pageWrap{max-width:1200px;margin:0 auto;padding:18px 18px 26px}
+    .topbar{
+      display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;
+      margin-bottom:12px
+    }
+    .brand{display:flex;align-items:center;gap:10px}
+    .brand img{width:26px;filter:invert(1)}
+    .tabs{display:flex;gap:10px;flex-wrap:wrap}
+    .tab{
+      display:inline-flex;align-items:center;gap:8px;text-decoration:none;
+      padding:10px 12px;border-radius:12px;border:1px solid rgba(255,255,255,.12);
+      background:rgba(255,255,255,.06);color:#eef1f6;font-weight:700
+    }
+    .tab:hover{background:rgba(255,255,255,.10)}
+    .tab.active{
+      background:linear-gradient(135deg, var(--accent, #36d399), var(--accent2, #16a34a));
+      border-color:transparent;color:#fff
+    }
+    .grid{display:grid;gap:14px}
+    @media(min-width:980px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+    .card2{padding:14px}
+    .h{font-size:16px;font-weight:800;margin:0 0 6px;color:#fff}
+    .p{margin:0 0 10px;color:rgba(238,241,246,.85);font-size:13px;line-height:1.35}
+    .go{display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+    .kbd{font-size:12px;padding:3px 8px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06);color:#eef1f6}
+  </style>
+</head>
+<body>
+  <div class="pageWrap">
+    <div class="topbar">
+      <div class="brand">
+        <img src="/assets/logo-tt.png" alt="TT">
+        <div style="font-weight:800;color:#fff">Калькуляторы</div>
+      </div>
+      <div class="tabs">
+        <a class="tab active" href="/calc/app/kalkuljatory/">Список</a>
+        <a class="tab" href="/calc/app/raschjot-tonnazha-gruzov/">Тоннаж</a>
+        <a class="tab" href="/calc/app/kalkuljator-dostavki/">Доставка</a>
+        <a class="tab" href="/calc/app/kalkuljator-nagruzki-na-osi/">Оси</a>
+      </div>
+    </div>
+
+    <div class="card"><div class="c">
+      <div class="small" style="margin-bottom:10px;color:rgba(238,241,246,.75)">
+        Выбирай нужный калькулятор. Все значения сохраняются в браузере — можно переключаться без потери данных.
+        <span class="kbd">localStorage</span>
+      </div>
+
+      <div class="grid">
+        <div class="card card2">
+          <h3 class="h">Расчёт тоннажа / загрузки</h3>
+          <p class="p">Отсеки/позиции, плотность (ρ), литры/тонны/м³, итоги и мини-бриф.</p>
+          <a class="btn primary go" href="/calc/app/raschjot-tonnazha-gruzov/">Открыть →</a>
+        </div>
+
+        <div class="card card2">
+          <h3 class="h">Калькулятор доставки</h3>
+          <p class="p">Расстояние (вручную/карты), ставка ₽/км, рейсы, итоговая стоимость.</p>
+          <a class="btn primary go" href="/calc/app/kalkuljator-dostavki/">Открыть →</a>
+        </div>
+
+        <div class="card card2">
+          <h3 class="h">Нагрузка на оси</h3>
+          <p class="p">Упрощённая статика автопоезда (тягач + полуприцеп). Пока оставляем как есть.</p>
+          <a class="btn primary go" href="/calc/app/kalkuljator-nagruzki-na-osi/">Открыть →</a>
+        </div>
+      </div>
+    </div></div>
+  </div>
+</body>
+</html>
